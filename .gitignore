@@ -1,0 +1,17 @@
+# build outputs
+build/
+work/
+
+# release artifacts
+*.deb
+*.Packages
+*.ipa
+
+# objects / archives
+*.o
+*.a
+*.d
+
+# python bytecode
+__pycache__/
+.DS_Store

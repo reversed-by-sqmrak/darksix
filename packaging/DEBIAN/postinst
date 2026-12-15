@@ -1,0 +1,6 @@
+#!/bin/sh
+if [ -n "$CYDIA" ]; then
+    eval "echo 'finish:restart' >&$CYDIA"
+fi
+(sleep 1 && killall -9 SpringBoard) </dev/null >/dev/null 2>&1 &
+exit 0

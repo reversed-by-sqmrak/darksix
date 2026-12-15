@@ -1,0 +1,27 @@
+Package: com.example.darkos6
+Name: DarkOS6
+Description: Global dark mode for classic iOS 6 (6.0 - 6.1.6).
+ Complete dark theme experience preserving authentic skeuomorphism.
+ .
+ Features:
+ * Dark theme for system and third-party apps
+ * Authentic iOS 6 textures, bevels, and gradients
+ * SpringBoard icon and folder tinting (including Newsstand)
+ * Day / Night automatic scheduling
+ * Intensity slider and per-app toggle in Settings
+ .
+ Configuration: Settings -> DarkOS6
+ Disabled by default upon installation.
+ .
+ Developers: @iOS_VI_Documentation
+ Testers: @Survival_on_iOS_6, @kitalev, @notfence_dev
+ .
+ reversed by sqmrak :3
+Maintainer: @iOS_VI_Documentation
+Author: DarkOS6 Team (@iOS_VI_Documentation)
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Recommends: preferenceloader
+Architecture: iphoneos-arm
+Version: 1.0.1
+Installed-Size: 584
